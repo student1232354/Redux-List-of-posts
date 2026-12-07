@@ -14,6 +14,7 @@ A React + TypeScript application for browsing users and their posts, with the wh
 - **Loading Handling**: an artificial 300 ms delay in the client makes it easy to test loaders and error states.
 - **Persistent Data**: a small `localStorage` helper (`read`, `write`, `init`) for saving data between sessions.
 
+
 ---
 
 ## Tech Stack & Tools
