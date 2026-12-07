@@ -10,7 +10,6 @@ A React + TypeScript application for browsing users and their posts, with the wh
 
 - **User Selector**: choose a user from a dropdown to see their posts.
 - **Posts Table**: list of posts with ID and title, plus an **Open** button for each post.
-- **Centralized State**: users, posts, and selected items are stored in a Redux store and updated through actions and reducers.
 - **Server Integration**: all requests go through a typed `FetchClient` (`GET`, `POST`, `PATCH`, `DELETE`).
 - **Loading Handling**: an artificial 300 ms delay in the client makes it easy to test loaders and error states.
 - **Persistent Data**: a small `localStorage` helper (`read`, `write`, `init`) for saving data between sessions.
@@ -21,7 +20,7 @@ A React + TypeScript application for browsing users and their posts, with the wh
 
 - **Frontend**: React, TypeScript, HTML5, CSS/SCSS
 - **State Management**: Redux (store, actions, reducers) <+ Redux Toolkit
-- **API Layer**: Fetch API wrapper (`FetchClient`), optional Axios-based client
+- **API Layer**: Fetch API wrapper (`FetchClient`), so I haven't done anything with db, just made simple    API connection to Mate Academy db
 - **Backend API**: Mate Academy Students API (`https://mate.academy/students-api`)
 - **Environment & Bundling**: Node.js, NPM, Vite
 - **Deployment**: GitHub Pages
