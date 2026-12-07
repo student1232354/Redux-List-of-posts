@@ -1,0 +1,14 @@
+.Loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.Loader__spinner {
+  width: 3rem;
+  height: 3rem;
+  border: 0.3rem solid #dbdbdb;
+  border-top-color: #3273dc;
+  border-radius: 50%;
+}/*# sourceMappingURL=Loader.css.map */
